@@ -1,36 +1,46 @@
 class Solution {
 public:
-  
-    int binarySearch(vector<int>& nums, int target, bool goLeft) {
-        int lo = 0;
-        int hi = (int)nums.size() - 1;
-        int result = -1;   
+    vector<int> searchRange(vector<int>& nums, int target) {
+        int n = nums.size();
+        int first = -1, last = -1;
 
-        while (lo <= hi) {
-            int mid = lo + (hi - lo) / 2;   
+        // Find first occurrence
+        int st = 0, end = n - 1;
 
-            if (nums[mid] < target) {
-                lo = mid + 1;   
+        while(st <= end) {
+            int mid = st + (end - st) / 2;
 
-            } else if (nums[mid] > target) {
-                hi = mid - 1;   
-
-            } else {
-                
-                result = mid;  
-
-                if (goLeft)
-                    hi = mid - 1;   
-                else
-                    lo = mid + 1;  
+            if(nums[mid] < target) {
+                st = mid + 1;
+            }
+            else if(nums[mid] > target) {
+                end = mid - 1;
+            }
+            else {
+                first = mid;
+                end = mid - 1;
             }
         }
-        return result;
-    }
 
-    vector<int> searchRange(vector<int>& nums, int target) {
-        int left  = binarySearch(nums, target, true);   
-        int right = binarySearch(nums, target, false);  
-        return {left, right};
+        // Find last occurrence
+        st = 0;
+        end = n - 1;
+
+        while(st <= end) {
+            int mid = st + (end - st) / 2;
+
+            if(nums[mid] < target) {
+                st = mid + 1;
+            }
+            else if(nums[mid] > target) {
+                end = mid - 1;
+            }
+            else {
+                last = mid;
+                st = mid + 1;
+            }
+        }
+
+        return {first, last};
     }
 };
