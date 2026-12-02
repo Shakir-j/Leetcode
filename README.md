@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Shakir-j/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Shakir-j/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Shakir-j/Leetcode/tree/master/0057-insert-interval) |
+| [0075-sort-colors](https://github.com/Shakir-j/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Shakir-j/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shakir-j/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Shakir-j/Leetcode/tree/master/0085-maximal-rectangle) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shakir-j/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Shakir-j/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Shakir-j/Leetcode/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/Shakir-j/Leetcode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Shakir-j/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Shakir-j/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Shakir-j/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Shakir-j/Leetcode/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/Shakir-j/Leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Shakir-j/Leetcode/tree/master/0075-sort-colors) |
 | [0349-intersection-of-two-arrays](https://github.com/Shakir-j/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/Shakir-j/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Shakir-j/Leetcode/tree/master/0455-assign-cookies) |
@@ -179,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Shakir-j/Leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Shakir-j/Leetcode/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Shakir-j/Leetcode/tree/master/0455-assign-cookies) |
 ## Dynamic Programming
 |  |
@@ -318,4 +322,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Shakir-j/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Shakir-j/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
