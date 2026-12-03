@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Shakir-j/Leetcode/tree/master/0029-divide-two-integers) |
 | [0189-rotate-array](https://github.com/Shakir-j/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Shakir-j/Leetcode/tree/master/0231-power-of-two) |
+| [0507-perfect-number](https://github.com/Shakir-j/Leetcode/tree/master/0507-perfect-number) |
 ## Backtracking
 |  |
 | ------- |
