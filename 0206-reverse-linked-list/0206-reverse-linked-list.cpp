@@ -8,38 +8,10 @@
  *     ListNode(int x, ListNode *next) : val(x), next(next) {}
  * };
  */
-
-
- // ITERATIVE APPROACH 
- 
- /*
 class Solution {
 public:
     ListNode* reverseList(ListNode* head) {
-        ListNode* temp = head;
-        ListNode* prev = NULL;
-
-        while(temp != NULL) {
-            ListNode* front = temp->next;
-            temp->next = prev;
-            prev = temp;
-            temp = front;
-        }
-
-        return prev;
-    }
-}; 
-
-*/
-
-
-// RECURSION APPROACH
-class Solution {
-public:
-    ListNode* reverseList(ListNode* head) {
-        if(head == NULL || head->next == NULL) {
-            return head;
-        }
+        if(head == NULL || head->next == NULL) return head;
 
         ListNode* newHead = reverseList(head->next);
         ListNode* front = head->next;
