@@ -10,7 +10,7 @@
  * };
  */
 
- // Revursive Appraoch
+ // Revursive Approach
 class Solution {
 
 private:
@@ -37,6 +37,8 @@ public:
 
 
 /*
+
+// Iterative Approach
 class Solution {
 public:
     vector<int> rightSideView(TreeNode* root) {
